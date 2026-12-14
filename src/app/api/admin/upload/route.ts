@@ -113,7 +113,7 @@ export async function POST(req: NextRequest) {
   }
 
   const input = Buffer.from(await file.arrayBuffer())
-  let output = input
+  let output: Buffer<ArrayBufferLike> = input
   let name: string
 
   if (isImage && file.type !== 'image/gif') {
