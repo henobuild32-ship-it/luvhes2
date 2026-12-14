@@ -209,3 +209,7 @@ limite. Les CV sont stockés dans le Blob privé et servis uniquement après aut
   modifiables dans *Paramètres*.
 - Les fichiers de base locale et les téléversements sont exclus de Git.
 
+
+### Public contact details
+
+Set NEXT_PUBLIC_SITE_EMAIL, NEXT_PUBLIC_SITE_REPRESENTATIVE, NEXT_PUBLIC_SITE_WHATSAPP (comma-separated numbers), and NEXT_PUBLIC_SITE_FORM_WHATSAPP in Vercel. These values appear publicly on the site; they are kept out of the public source repository. Payment account details remain on the donation page.

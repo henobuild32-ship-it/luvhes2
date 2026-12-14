@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 128" role="img" aria-label="Airtel Money">
+  <g>
+    <!-- Badge rouge Airtel -->
+    <circle cx="62" cy="64" r="48" fill="#ED1C24"/>
+    <circle cx="62" cy="64" r="48" fill="none" stroke="#c4141b" stroke-width="0"/>
+    <path d="M62 16a48 48 0 0 1 34 82" fill="none" stroke="#ffffff" stroke-width="0" />
+    <text x="62" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900" font-style="italic" fill="#ffffff">a</text>
+    <!-- Wordmark -->
+    <text x="124" y="70" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#1a1a1a">airtel</text>
+    <text x="126" y="100" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="6" fill="#ED1C24">MONEY</text>
+  </g>
+</svg>

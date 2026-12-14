@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 128" role="img" aria-label="M-Pesa Vodacom">
+  <g>
+    <!-- Badge vert Vodacom/Safaricom -->
+    <rect x="14" y="16" width="96" height="96" rx="24" fill="#3DAE2B"/>
+    <!-- accent rouge signature -->
+    <path d="M86 16h24a24 24 0 0 1-24 24z" fill="#E30613" opacity="0" />
+    <circle cx="94" cy="26" r="12" fill="#E30613"/>
+    <text x="62" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="900" fill="#ffffff">M</text>
+    <!-- Wordmark -->
+    <text x="126" y="68" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="900" fill="#3DAE2B">M<tspan fill="#E30613">-</tspan>PESA</text>
+    <text x="127" y="98" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#E30613">Vodacom</text>
+  </g>
+</svg>
